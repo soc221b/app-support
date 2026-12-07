@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support home and FAQ
+    url: https://soc221b.github.io/app-support/
+    about: Common questions, restoring purchases, subscriptions and privacy policies.
+  - name: Refunds and billing (Apple)
+    url: https://reportaproblem.apple.com
+    about: Refunds and billing are handled by Apple, not by the developer.

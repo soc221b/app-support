@@ -1,0 +1,7 @@
+title: App Support
+description: Help, privacy policies and contact for TaperDown and Hours Tracker.
+url: "https://soc221b.github.io"
+baseurl: "/app-support"
+theme: jekyll-theme-primer
+exclude:
+  - README.md
