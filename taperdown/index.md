@@ -26,7 +26,7 @@ Importing adds the backup to what is already in the app; it does not erase anyth
 
 ### How do I lock the app?
 
-Gear button > **Privacy** > **Lock with Face ID**. TaperDown then asks for Face ID (or your passcode) when you open it. Turn on **Hide names on widgets and notifications** to keep item names off your Home Screen, Lock Screen and notifications.
+TaperDown has no lock of its own. On iOS 18 or later, iOS can lock it for you: touch and hold the TaperDown icon on the Home Screen, then tap **Require Face ID**; iOS then asks for Face ID (or your passcode) when you open it. To keep item names off your Home Screen, Lock Screen and notifications, tap the gear button, then turn on **Hide Names** in the **Privacy** section.
 
 ### Which widgets are there?
 
@@ -34,7 +34,7 @@ Add the **Today** widget to the Home Screen or Lock Screen. It shows the time si
 
 ### What is the craving timer?
 
-Tap **Ride out a craving** for a 10-minute timer with a breathing guide. With TaperDown Pro the timer also shows on the Lock Screen and in the Dynamic Island as a Live Activity. You can turn Live Activities off in the iPhone Settings app under **Apps** > **TaperDown**.
+Tap **Wait Out a Craving** for a 10-minute timer that shows when it ends. With TaperDown Pro on iOS 26 or later, turn on **Show on Lock Screen** in the running timer: the countdown then also shows on the Lock Screen and in the Dynamic Island, and your iPhone rings when time is up, even in Silent mode or a Focus. The first time you turn it on, iOS asks whether TaperDown may schedule alarms. You can turn off TaperDown's alarms and Live Activities in the iPhone Settings app under **Apps** > **TaperDown**.
 
 ### How do notifications work?
 
@@ -46,7 +46,7 @@ Tap **Undo** under the +1 button to remove your most recent entry from the last 
 
 ### What does TaperDown Pro include, and how do I restore it?
 
-Pro adds tracking several things at once, your own reduction plan, your full history (the free version shows the last 7 days), logging from widgets, Control Center and Siri, the craving timer on the Lock Screen, and CSV export. It is available as a monthly or yearly subscription or a one-time purchase; the App Store shows the price and any free trial before you buy.
+Pro adds tracking several things at once, your own reduction plan, your full history (the free version shows the last 7 days), logging from widgets, Control Center and Siri, the craving timer in the Dynamic Island and on the Lock Screen, with an alarm when time is up (iOS 26 or later), and CSV export. It is available as a monthly or yearly subscription or a one-time purchase; the App Store shows the price and any free trial before you buy.
 
 To restore Pro on a new iPhone, use the same Apple Account and tap gear button > **TaperDown Pro** > **Restore Purchases**. For subscriptions, refunds and Family Sharing, see [Purchases and subscriptions]({{ '/' | relative_url }}#purchases-and-subscriptions).
 

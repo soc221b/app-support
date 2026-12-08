@@ -5,9 +5,9 @@ permalink: /taperdown/privacy/
 
 # TaperDown Privacy Policy
 
-Effective date: December 7, 2026
+Effective date: December 8, 2026
 
-This policy covers the iPhone app TaperDown: Quit Vaping Tracker ("TaperDown"), including its widgets, Control Center control, Live Activity and Siri and Shortcuts actions. It is provided by the developer of TaperDown, the seller shown on its App Store page ("we", "us").
+This policy covers the iPhone app TaperDown: Quit Vaping Tracker ("TaperDown"), including its widgets, Control Center control, craving timer alarm and Live Activity, and Siri and Shortcuts actions. It is provided by the developer of TaperDown, the seller shown on its App Store page ("we", "us").
 
 ## Summary
 
@@ -23,10 +23,10 @@ TaperDown stores what you enter and what it needs to work:
 - the things you track: type, name, unit, cost and currency, and your usual daily amount;
 - quit times and attempts, reduction plans, and each +1 entry with its time and whether it was logged in the app or by an action (widget, Control Center or Siri);
 - craving timers, with the strength, triggers and outcome you choose;
-- milestones reached and your settings (Face ID lock, hiding names, notifications);
+- milestones reached and your settings (hiding names, notifications, showing the craving timer on the Lock Screen);
 - whether you have TaperDown Pro, and the age range result described below.
 
-TaperDown uses this data only on your iPhone: to show your progress, savings, milestones, history and charts, to run your reduction plan, and for its widgets, notifications, Live Activity and actions, and the files you export. Some of it, such as nicotine use, is health-related. TaperDown keeps all of it in the app's own storage on your iPhone, which only TaperDown and its widgets and actions on that iPhone can read. TaperDown does not use iCloud sync and does not send this data over the internet.
+TaperDown uses this data only on your iPhone: to show your progress, savings, milestones, history and charts, to run your reduction plan, and for its widgets, notifications, craving timer alarm, Live Activity and actions, and the files you export. Some of it, such as nicotine use, is health-related. TaperDown keeps all of it in the app's own storage on your iPhone, which only TaperDown and its widgets and actions on that iPhone can read. TaperDown does not use iCloud sync and does not send this data over the internet.
 
 **iPhone backups.** If you back up your iPhone with iCloud Backup or to a computer, iOS includes app data, including TaperDown's, as it does for other apps. These backups are made by iOS and stored by Apple or on your computer; we cannot access them. You can leave TaperDown out of iCloud Backup in your iPhone's iCloud backup settings.
 
@@ -46,13 +46,13 @@ TaperDown Pro is sold through the App Store. Apple processes the payment; we nev
 
 TaperDown is for adults 18 and over. On iOS 26 and later, TaperDown asks iOS for your age range using Apple's Declared Age Range feature. iOS controls whether and how the range is shared. TaperDown uses the answer only to decide whether to open: if the shared range is entirely under 18, the app shows a message instead of its content. The result (the shared range and whether a parent or guardian set it, or that no range was shared) and the time the app asked are saved on your iPhone so the app does not ask every time; it asks again after about 180 days. The result is never sent to us.
 
-## Notifications and Live Activities
+## Notifications, alarms and Live Activities
 
-Notifications are optional. If you turn on **Milestones and goal changes**, TaperDown asks for permission and schedules the notifications on your iPhone. They are not sent from a server. **Hide names on widgets and notifications** removes item names from them. The craving timer Live Activity is started and updated on your iPhone.
+Notifications are optional. If you turn on **Milestones and goal changes**, TaperDown asks for permission and schedules the notifications on your iPhone. They are not sent from a server.
 
-## Face ID
+The craving timer's alarm is optional too (TaperDown Pro, iOS 26 or later). TaperDown asks for permission to schedule alarms only the first time you turn on **Show on Lock Screen** in a running craving timer. The alarm is scheduled with iOS on your iPhone: iOS shows its countdown on the Lock Screen and in the Dynamic Island as a Live Activity and rings when time is up. Nothing about it is sent to a server.
 
-The optional Face ID lock uses iOS (Face ID or your passcode). TaperDown only learns whether unlocking succeeded. It never receives your face data or passcode.
+**Hide Names** removes item names from widgets, notifications and the craving timer on the Lock Screen.
 
 ## Siri, Shortcuts and links
 
@@ -63,8 +63,9 @@ Siri and Shortcuts actions run on your iPhone. When you speak to Siri, Apple han
 You can change these at any time in TaperDown's settings or in the iPhone Settings app:
 
 - Notifications: turn off **Milestones and goal changes** in TaperDown, or turn off notifications for TaperDown in iPhone Settings > **Notifications**.
+- Alarms: turn off **Show on Lock Screen** in a running craving timer, or turn off alarms for TaperDown in iPhone Settings > **Apps** > **TaperDown**.
 - Live Activities: iPhone Settings > **Apps** > **TaperDown**.
-- Face ID lock and hiding names: TaperDown's settings, **Privacy** section.
+- Hiding names: TaperDown's settings, **Privacy** section.
 - Analytics shared with developers: iPhone Settings > **Privacy & Security** > **Analytics & Improvements** > **Share With App Developers**.
 - Age range sharing is controlled by iOS and, for children, by their parent or guardian.
 
